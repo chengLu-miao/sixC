@@ -1,0 +1,17 @@
+C:\a_c#_work\AMy_program\SixC_6\bin\Debug\net8.0-windows\SixC_6.exe
+C:\a_c#_work\AMy_program\SixC_6\bin\Debug\net8.0-windows\SixC_6.deps.json
+C:\a_c#_work\AMy_program\SixC_6\bin\Debug\net8.0-windows\SixC_6.runtimeconfig.json
+C:\a_c#_work\AMy_program\SixC_6\bin\Debug\net8.0-windows\SixC_6.dll
+C:\a_c#_work\AMy_program\SixC_6\bin\Debug\net8.0-windows\SixC_6.pdb
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.Form1.resources
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.csproj.GenerateResource.cache
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.GeneratedMSBuildEditorConfig.editorconfig
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.AssemblyInfoInputs.cache
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.AssemblyInfo.cs
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.csproj.CoreCompileInputs.cache
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.dll
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\refint\SixC_6.dll
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.pdb
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.genruntimeconfig.cache
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\ref\SixC_6.dll
+C:\a_c#_work\AMy_program\SixC_6\obj\Debug\net8.0-windows\SixC_6.Properties.Resources.resources
